@@ -11,30 +11,44 @@ const Trusted = () => {
           </div>
         </div>
         <div className="skills-row">
-          <button className="skill-pill">
-            <span>HTML</span>
-          </button>
-          <button className="skill-pill">
-            <span>CSS</span>
-          </button>
-          <button className="skill-pill">
-            <span>SCSS</span>
-          </button>
-          <button className="skill-pill">
-            <span>BOOTSTRSP</span>
-          </button>
-          <button className="skill-pill">
-            <span>JAVASCRIPT</span>
-          </button>
-          <button className="skill-pill">
-            <span>JQUERY</span>
-          </button>
-          <button className="skill-pill">
-            <span>REACT</span>
-          </button>
+          <a href="https://aghadiinfotech.com/#let'sdiscuss">
+            <button className="skill-pill">
+              <span>HTML</span>
+            </button>
+          </a>
+          <a href="https://aghadiinfotech.com/#let'sdiscuss">
+            <button className="skill-pill">
+              <span>CSS</span>
+            </button>
+          </a>
+          <a href="https://aghadiinfotech.com/#let'sdiscuss">
+            <button className="skill-pill">
+              <span>SCSS</span>
+            </button>
+          </a>
+          <a href="https://aghadiinfotech.com/#let'sdiscuss">
+            <button className="skill-pill">
+              <span>BOOTSTRSP</span>
+            </button>
+          </a>
+          <a href="https://aghadiinfotech.com/#let'sdiscuss">
+            <button className="skill-pill">
+              <span>JAVASCRIPT</span>
+            </button>
+          </a>
+          <a href="https://aghadiinfotech.com/#let'sdiscuss">
+            <button className="skill-pill">
+              <span>JQUERY</span>
+            </button>
+          </a>
+          <a href="https://aghadiinfotech.com/#let'sdiscuss">
+            <button className="skill-pill">
+              <span>REACT</span>
+            </button>
+          </a>
         </div>
         <div className="banner-btn btn-free-trial">
-          <a href="#">View All</a>
+          <a href="https://aghadiinfotech.com/">View All</a>
         </div>
       </div>
     </div>

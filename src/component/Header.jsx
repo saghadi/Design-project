@@ -8,7 +8,7 @@ const Header = () => {
       <Container>
         <div className="nav-bar">
           <div className="main-logo">
-            <a href="#" className="brand">
+            <a href="/" className="brand">
               <img src={Logo} alt="" />
             </a>
           </div>
@@ -32,7 +32,7 @@ const Header = () => {
             </ul>
           </nav>
           <div className="nav-cta">
-            <a href="#" className="btn-free-trial">
+            <a href="https://aghadiinfotech.com/" className="btn-free-trial">
               Free Trial
             </a>
           </div>
